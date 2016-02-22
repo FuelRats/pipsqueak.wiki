@@ -5,11 +5,12 @@ While there are new commands that dispatchers should start using with the new bo
 ## Autodetection and Autocorrection
 Procedural system names will trigger the autocorrection filter, which is very similar to the Hexchat-based one Dewin runs.  If the autocorrection triggers on a line that is being added to a case, the case notes will have the *corrected* line, followed by a line noting the correction and what the original version was.  `!sub` does not **add** lines to a case, so can be used to correct the bot in the unlikely event that autocorrection is wrong.
 
-Commands that **add** new lines to a case trigger auto*detect*ion, which is not the same as auto*correct*ion.  These commands including ratsignal/drillsignal, `!inject` and `!grab`, but notably do *not* include `!sub`.
+Commands that **add** new lines to a case trigger auto*detect*ion, which is not the same as auto*correct*ion.  These commands are ratsignal/drillsignal, `!inject` and `!grab`, but *not* include `!sub`.
 
 Autodetection includes case platform (PC or Xbox) and starsystem name.  In both cases, this cannot override any existing platform or location that is already set on the case and thus will not undo any manual corrections made by a dispatcher.  Starsystem detection requires an exact match in EDSM, and some systems are excluded to avoid false positives (e.g. "Bot", "Alrai" by itself without coordinates, etc.)
 
 The bot will indicate any sort of autodetection that has happened in its response to a new line being added, e.g.
+
 > Received R@SIGNAL from Dewin.  Calling all available rats!  **(Case 0, XB, MCC 811)**
 
 *The general philosophy on autodetection/autocorrection is to error on the side of never giving a wrong answer, even if this means it occasionally cannot give a correct answer.*
