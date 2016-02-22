@@ -3,7 +3,7 @@ Here are some notable changes between Mecha 1.0 and Mecha 2.0.
 While there are new commands that dispatchers should start using with the new bot, the design is explicitly intended to allow at least partial functionality using all of the commands you're used to using with no changes.
 
 ## Drillsqueak[BOT]
-Drillsqueak is a dedicated bot for drills and early release testing.  It is entirely independant from Mechasqueak, so drillspatchers may create cases on it without affecting real rescues.
+Drillsqueak is a dedicated bot for drills and early release testing, and lives in #DrillRats.  It is entirely independant from Mechasqueak, so drillspatchers may create cases on it without affecting real rescues.
 
 Drillsqueak responds to `drillsignal` the same way that Mecha responds to `ratsignal`.  Drillsqueak does not respond to ratsignal.
 
