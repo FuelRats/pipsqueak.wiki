@@ -2,6 +2,11 @@ Here are some notable changes between Mecha 1.0 and Mecha 2.0.
 
 While there are new commands that dispatchers should start using with the new bot, the design is explicitly intended to allow at least partial functionality using all of the commands you're used to using with no changes.
 
+## Drillsqueak[BOT]
+Drillsqueak is a dedicated bot for drills and early release testing.  It is entirely independant from Mechasqueak, so drillspatchers may create cases on it without affecting real rescues.
+
+Drillsqueak responds to `drillsignal` the same way that Mecha responds to `ratsignal`.  Drillsqueak does not respond to ratsignal.
+
 ## Autodetection and Autocorrection
 Procedural system names will trigger the autocorrection filter, which is very similar to the Hexchat-based one Dewin runs.  If the autocorrection triggers on a line that is being added to a case, the case notes will have the *corrected* line, followed by a line noting the correction and what the original version was.  `!sub` does not **add** lines to a case, so can be used to correct the bot in the unlikely event that autocorrection is wrong.
 
