@@ -44,8 +44,10 @@ Command | Alias of
 ## Notable Changes to Existing Commands
 - All commands that reference a case may match CMDR name in addition to IRC name.
 - `!list` now has `!list -n`, which shows the CMDR name in addition to the IRC name.  CMDR names are only shown when different from the IRC names.
+
   > 1 active case: [1]Dewin (CMDR Totalnoob); No inactive cases
 - `!quote` shows all of the new case attributes.
+
   > Dewin (CMDR Totalnoob)'s case #1 at MCC 811 (XB) opened Feb 22 06:19:17 UTC (26m,44s ago), updated Feb 22 06:46:01 UTC (1s ago)
 - `!search` is much faster, but has a much more condensed format.
 - `!fact` is completely overhauled to allow (some) people to edit facts online.
