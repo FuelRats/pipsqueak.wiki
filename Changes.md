@@ -18,4 +18,7 @@ There are a few new commands with special functions aside from a lot of new fact
 ## Rat name detection
 This goes in common with the API/Website update as Rats will now be able to register their IRC names with the Website. If the `!assign` or `!go` command is used the bot will search the API for compatible usernames and respond with the appropriate CMDR name / Gamertag if it finds the name.
 
+## Operations
+You can now also tag Rescues as operations by setting a title with the `!title <case> <title>` command. This will make the rescue be represented by that name in the !list command to easier identify it.
+
 Other than that there are a few smaller changes that you'll notice and just see as "neat", but you won't need to worry about them.
