@@ -10,7 +10,7 @@ When the dispatcher `!close`s a rescue, a direct link to edit the Rescue in the 
 There are a few new commands with special functions aside from a lot of new facts. These include the following:
 
 |Command|Description|example|
-|-------|-----------|-------|
+|-----------------------------------|--------------------------------------------|-------------------------|
 |`!closed`|Shows the last 5 closed rescues with their unique ids.|`!closed`|
 |`!reopen <id>`|Reopens the specified case. Channel OP only.|`!reopen aosi2-asddd4-43gg-34`|
 |`!delete <id>`|Deletes a rescue from the Database. Bot-Admin only. (Marenthyu, Absolver, xlexious, etc.) To be used with caution as this is only reversable by a very annoyed xlexious in a manual process.|`!delete aosi2-asddd4-43gg-34`|
