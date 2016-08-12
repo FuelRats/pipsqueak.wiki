@@ -1,7 +1,7 @@
 Here are some notable changes that got introduced with the switching to the new IRC:
 
 ## Ratmama[BOT]
-This new Bot has a lot of jobs, but is not tied to pipsqueak, but pipsqueak will parse the information it provides when a new client logs in via the webinterface.
+This new Bot has a lot of jobs, but is not tied to MechaSqueak, but MechaSqueak will parse the information it provides when a new client logs in via the webinterface.
 
 ## Paperwork link
 When the dispatcher `!close`s a rescue, a direct link to edit the Rescue in the API will be posted to chat. Anyone registered on the Website can edit the Case using this link until 1 hour after creation of the rescue. After this time perios, only assigned Rats or admins can edit rescues. This means that the `!assign`/`!go` command is mandatory if the rescue took over an hour. All dispatchers are advised to always assign rats if possible.
