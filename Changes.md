@@ -1,13 +1,15 @@
 Here are some notable changes that got introduced with the switching to the new IRC:
 
 ## Ratmama[BOT]
-This new Bot has a lot of jobs, but is not tied to MechaSqueak, but MechaSqueak will parse the information it provides when a new client logs in via the webinterface.
+This new Bot has a lot of jobs, but is not tied to MechaSqueak, but MechaSqueak will parse the information it provides when a new client logs in via the webinterface. She also looks after The Mischief and gives you extra flags, to make you stand out, as long as you have registrered and identified yourself properly. [(Read me for more info)](http://t.fuelr.at/ircfaq)
 
 ## Paperwork link
 When the dispatcher `!close`s a rescue, a direct link to edit the Rescue in the API will be posted to chat. Anyone registered on the Website can edit the Case using this link until 1 hour after creation of the rescue. After this time perios, only assigned Rats or admins can edit rescues. This means that the `!assign`/`!go` command is mandatory if the rescue took over an hour. All dispatchers are advised to always assign rats if possible.
 
 ## Reopening and deletion of Rescues
-There are a few new commands with special functions aside from a lot of new facts. These include the following:
+There are a few new commands with special functions aside from a lot of new facts. 
+To be able to use these commands, you need special access.
+The commands include the following:
 
 |Command|Description|example|
 |-----------------------------------|--------------------------------------------|-------------------------|
