@@ -35,7 +35,7 @@
 
 
 
-clapton notes:
-finish ratboard (obviously)
-Sort by function (board, case/rescue, mdl, debug/utility, etc????)
-add facts, search, and shortener modules.
+clapton notes:  
+finish ratboard (obviously)  
+Sort by function (board, case/rescue, mdl, debug/utility, etc????)  
+add facts, search, and shortener modules.  
