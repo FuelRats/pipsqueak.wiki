@@ -36,6 +36,7 @@
 
 
 clapton notes:  
-finish ratboard (obviously)  
+finish ratboard (obviously)
+Simplify table, Expand into command sections below.
 Sort by function (board, case/rescue, mdl, debug/utility, etc????)  
-add facts, search, and shortener modules.  
+add facts, search, and shortener modules.
