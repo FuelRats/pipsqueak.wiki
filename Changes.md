@@ -1,3 +1,5 @@
+_Disclaimer: This page is NOT maintained frequently. It will most likely always be out of date. To see all the new stuff, check the commit history or the [Commands Page](https://github.com/FuelRats/pipsqueak/wiki/Command-Reference) - it should be updated more frequently._
+
 Here are some notable changes that got introduced with the switching to the new IRC:
 
 ## Ratmama[BOT]
