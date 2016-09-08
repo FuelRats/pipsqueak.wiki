@@ -1,305 +1,262 @@
 _Disclaimer: This page is a work in progress, and will be fully filled out within the next few days._
-
-# Rat Board
-|Command                                                      |Description                                                                                                                                                                           |
-|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|`!active <Client Name|Case #>`                               |Toggles the active status of a case.                                                                                                                                                  |
-|`!assign <Client Name|Case #> <Rat1> [rat2] [rat3]`          |Assigns rats to a client's case.                                                                                                                                                      |
-|`!clear <Client Name|Case #> [First Limpet Sender]`          |Marks a case as closed, and adds the first limpet sender to the case if specified.                                                                                                    |
-|`!closed`                                                    |Lists the last 5 closed rescues, and their corresponding database IDs.                                                                                                                |
-|`!cmdr <Client Name|Case #> <CMDR name>`                     |Sets a client's in-game CMDR name.                                                                                                                                                    |
-|`!codered <Client Name|Case #>`                              |Toggles the code red status of a case.                                                                                                                                                |
-|`!delete <Rescue ID|List>`                                   |Deletes a rescue, or lists rescues up for deletion.                                                                                                                                   |
-|`!epic <Client Name|Case #>`                                 |Toggles the Epic status of a case.                                                                                                                                                    |
-|`!flush`                                                     |Resets cached RatNames. Helps with bugged rag names on !assign                                                                                                                        |
-|`!grab <Client Name>`                                        |Grabs the last message the client sent, and adds it to their case.                                                                                                                    |
-|`!host`                                                      |Shows you your current host to verify priviliges.                                                                                                                                     |
-|`!inject <Client Name|Case #> <Text to Add>`                 |Injects a custom line of text into the client's case. If no case is found, a new case is opened.                                                                                      |
-|`!list [-iru@]`                                              |List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids. |
-|`!md <Client Name|Case #> <Reason for Deletion>`             |Marks a case as closed, and adds it to the Marked for Deletion List™.                                                                                                                 |
-|`!mdlist`                                                    |Shows the Marked for Deletion List™. (For cool people only)                                                                                                                           |
-|`!mdremove <Rescue ID>`                                      |Removes a case from the Marked for Deletion List™ (Does NOT reopen the case!)                                                                                                         |
-|`!pc <Client Name|Case #>`                                   |Sets a case's platform to PC.                                                                                                                                                         |
-|`!pwl <Client Name|Case #>`                                  |Creates and shortens the link for the paperwork of a case.                                                                                                                            |
-|`!quote <Client Name|Case #>`                                |Recites all known information for the specified open case.                                                                                                                            |
-|`!quoteid <Rescue ID>`                                       |Recites all known information for the specified rescue ID.                                                                                                                            |
-|`!ratid <ratname>`                                           |Gets a rats' ID from the API.                                                                                                                                                         |
-|`!refreshboard`                                              |Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.                                                         |
-|`!reopen <Rescue ID>`                                        |Reopens a case.                                                                                                                                                                       |
-|`!sub <Client Name|Case #> <Line Number> [Replacement Text]` |Substitute or delete an existing line of text to the client's case.<br> DOES NOT perform autocorrection/autodetection                                                                 |
-|`!sys <Client Name|Case #> <System Name>`                    |Sets a case's system.                                                                                                                                                                 |
-|`!title <Client Name|Case #> <Title to set>`                 |Sets the Operation title of a rescue.                                                                                                                                                 |
-|`!unassign <Client Name|Case #> <Rat1> [rat2] [rat3]`        |Removes rats from a client's case.                                                                                                                                                    |
-|`!version`                                                   |Shows the bot's current version and uptime.                                                                                                                                           |
-|`!xb <Client Name|Case #>`                                   |Sets a case's platform to Xbox.                                                                                                                                                       |
+_some cmd sections are missing, I'm still working on those but I ran out of time. -Clapton_
 
 
-##`!active`
->Toggles the active status of a case.
->  
->**Usage:** `!active <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:** `!activate` `!inactive` `!deactivate`  
->**Example:** `!active 2` `!active AClient`  
+_Click on the commands for more information._
+#Available Commands
+Command | Description
+--------|------------
+[`!active <Client Name|Board Index>`](#active) |Toggles the active status of a case.
+[`!assign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#assign) |Assigns rats to a client's case.
+[`!clear <Client Name|Board Index> [First Limpet Sender]`](#clear) |Marks a case as closed, and adds the first limpet sender to the case if specified.
+[`!closed`](#closed) |Lists the last 5 closed rescues, and their corresponding database IDs.
+[`!cmdr <Client Name|Board Index> <CMDR name>`](#cmdr) |Sets a client's in-game CMDR name.
+[`!codered <Client Name|Board Index>`](#codered) |Toggles the code red status of a case.
+[`!delete <Database ID|List>`](#delete) |Deletes a rescue, or lists rescues up for deletion.
+[`!epic <Client Name|Board Index>`](#epic) |Toggles the Epic status of a case.
+[`!flush`](#flush) |Resets cached RatNames. Helps with bugged rag names on !assign
+[`!grab <Client Name>`](#grab) |Grabs the last message the client sent, and adds it to their case.
+[`!host`](#host) |Shows you your current host to verify priviliges.
+[`!inject <Client Name|Board Index> <Text to Add>`](#inject) |Injects a custom line of text into the client's case. If no case is found, a new case is opened.
+[`!list [-iru@]`](#list) |List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
+[`!md <Client Name|Board Index> <Reason for Deletion>`](#md) |Marks a case as closed, and adds it to the Marked for Deletion List™.
+[`!mdlist`](#mdlist) |Shows the Marked for Deletion List™. (For cool people only)
+[`!mdremove <Database ID>`](#mdremove) |Removes a case from the Marked for Deletion List™ (Does NOT reopen the case!)
+[`!pc <Client Name|Board Index>`](#pc) |Sets a case's platform to PC.
+[`!pwl <Client Name|Board Index>`](#pwl) |Creates and shortens the link for the paperwork of a case.<br>(NOTE: !clear performs the same operation while closing a case!)
+[`!quote <Client Name|Board Index>`](#quote) |Recites all known information for the specified open case.
+[`!quoteid <Database ID>`](#quoteid) |Recites all known information for the specified Database ID.
+[`!ratid <Rat Name>`](#ratid) |Gets a rats' ID from the API.
+[`!refreshboard`](#refreshboard) |Forcefully resets the board, and grabs fresh information from the API.<br>(WARNING: Use with care, usage resets board numbers).
+[`!reopen <Database ID>`](#reopen) |Reopens a case.
+[`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) |Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)
+[`!sys <Client Name|Board Index> <System Name>`](#sys) |Sets a case's system.
+[`!title <Client Name|Board Index> <Title to set>`](#title) |Sets the Operation title of a rescue.
+[`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#unassign) |Removes rats from a client's case.
+[`!version`](#version) |Shows the bot's current version and uptime.
+[`!xb <Client Name|Board Index>`](#xb) |Sets a case's platform to Xbox.
 
 
-##`!assign`
->Assigns rats to a client's case.
->  
->**Usage:** `!assign <Client Name|Case #> <Rat1> [rat2] [rat3]`  
->**Permission:** `Rat`  
->**Aliases:** `!add` `!go`  
->**Example:**  
+# Case Management
+
+##!active
+>**Usage:** `!active <Client Name|Board Index>`  
+>
+>_Toggles the active status of a case._  
+>
+>**Aliases:** `!activate`, `!inactive`, `!deactivate`  
+>**Permission:** Rat   
 
 
-##`!clear`
->Marks a case as closed, and adds the first limpet sender to the case if specified.
->  
->**Usage:** `!clear <Client Name|Case #> [First Limpet Sender]`  
->**Permission:** `Rat`  
+##!assign
+>**Usage:** `!assign <Client Name|Board Index> <Rat1> [Rat2] [Rat3]...`  
+>
+>_Assigns rats to a client's case._  
+>
+>**Aliases:** `!add`, `!go`  
+>**Permission:** Rat  
+>**Related:** [`!unassign`](#unassign)
+
+
+##!clear
+>**Usage:** `!clear <Client Name|Board Index> [First Limpet Sender]`
+>
+>_Marks a case as closed, and adds the first limpet sender to the case if specified._
+>
 >**Aliases:** `!close`  
->**Example:**  
+>**Permission:** Rat  
+>**Related:** [`!reopen`](#reopen)
 
 
-##`!closed`
->Lists the last 5 closed rescues, and their corresponding database IDs.
->  
->**Usage:** `!closed`  
->**Permission:** `Rat`  
->**Aliases:** `!recent`  
->**Example:**  
-
-
-##`!cmdr`
->Sets a client's in-game CMDR name.
->  
->**Usage:** `!cmdr <Client Name|Case #> <CMDR name>`  
->**Permission:** `Rat`  
+##!cmdr
+>**Usage:** `!cmdr <Client Name|Board Index> <CMDR name>`
+>
+>_Sets a client's in-game CMDR name._
+>
 >**Aliases:** `!commander`  
->**Example:**  
+>**Permission:** Rat  
 
 
-##`!codered`
->Toggles the code red status of a case.
->  
->**Usage:** `!codered <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:** `!casered` `!cr`  
->**Example:**  
+##!codered
+>**Usage:** `!codered <Client Name|Board Index>`
+>
+>_Toggles the code red status of a case._
+>
+>**Aliases:** `!casered`, `!cr`  
+>**Permission:** Rat  
 
 
-##`!delete`
->Deletes a rescue, or lists rescues up for deletion.
->  
->**Usage:** `!delete <Rescue ID|List>`  
->**Permission:** `Overseer`  
->**Aliases:**  
->**Example:**  
+##!delete
+>**Usage:** `!delete <Database ID|List>`
+>
+>_Deletes a rescue, or lists rescues up for deletion._
+>
+>**Permission:** Overseer  
+>**Related:** [`!md`](#md), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)
 
 
-##`!epic`
->Toggles the Epic status of a case.
->  
->**Usage:** `!epic <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
+##!epic
+>**Usage:** `!epic <Client Name|Board Index>`
+>
+>_Toggles the Epic status of a case._
+>
+>**Permission:** Rat  
 
 
-##`!flush`
->Resets cached RatNames. Helps with bugged rag names on !assign
->  
->**Usage:** `!flush`  
->**Permission:** `Rat`  
->**Aliases:** `!resetnames` `!rn` `!flushnames` `!fn`  
->**Example:**  
+##!grab
+>**Usage:** `!grab <Client Name>`
+>
+>_Grabs the last message the client sent, and adds it to their case._
+>
+>**Permission:** Rat
+>**Related:** [`!inject`](#inject), [`!sub`](#sub)
 
 
-##`!grab`
->Grabs the last message the client sent, and adds it to their case.
->  
->**Usage:** `!grab <Client Name>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
+##!inject
+>**Usage:** `!inject <Client Name|Board Index> <Text to Add>`
+>
+>_Injects a custom line of text into the client's case. If no case is found, a new case is opened._
+>
+>**Permission:** Rat  
+>**Related:** [`!grab`](#grab), [`!sub`](#sub)
 
 
-##`!host`
->Shows you your current host to verify priviliges.
->  
->**Usage:** `!host`  
->**Permission:** `None`  
->**Aliases:**  
->**Example:**  
+##!pc
+>**Usage:** `!pc <Client Name|Board Index>`
+>
+>_Sets a case's platform to PC._
+>
+>**Permission:** Rat  
+>**Related:** [`!xb`](#xb)
 
 
-##`!inject`
->Injects a custom line of text into the client's case. If no case is found, a new case is opened.
->  
->**Usage:** `!inject <Client Name|Case #> <Text to Add>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
+##!pwl
+>**Usage:** `!pwl <Client Name|Board Index>`
+>
+>_Creates and shortens the link for the paperwork of a case.<br>(NOTE: !clear performs the same operation while closing a case!)_
+>
+>**Aliases:** `!pwlink`, `!paperwork`, `!paperworklink`  
+>**Permission:** Rat  
 
 
-##`!list`
->List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
->  
->**Usage:** `!list [-iru@]`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
+##!quote
+>**Usage:** `!quote <Client Name|Board Index>`
+>
+>_Recites all known information for the specified open case._
+>
+>**Permission:** Rat  
+>**Related:** [`!list`](#list), [`!quoteid`](#quoteid)
 
 
-##`!md`
->Marks a case as closed, and adds it to the Marked for Deletion List™.
->  
->**Usage:** `!md <Client Name|Case #> <Reason for Deletion>`  
->**Permission:** `Rat`  
+
+##!quoteid
+>**Usage:** `!quoteid <Database ID>`
+>
+>_Recites all known information for the specified Database ID._
+>
+>**Permission:** Rat  
+>**Related:** [`!list`](#list), [`!quote`](#quote)
+
+
+!reopen
+!sub
+!sys
+!title
+!unassign
+!xb
+
+# Board Management
+
+##!closed
+>**Usage:** `!closed`
+>
+>_Lists the last 5 closed rescues, and their corresponding database IDs._
+>
+>**Aliases:** `!recent`  
+>**Permission:** Rat  
+
+
+##!list
+>**Usage:** `!list [-iru@]`
+>
+>_List the currently active, open cases.<br><br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids._
+>
+>**Permission:** Rat  
+>**Related:** [`!quote`](#quote), [`!quoteid`](#quoteid), [`!refreshboard`](#refreshboard)
+
+
+##!refreshboard
+>**Usage:** `!refreshboard`
+>
+>_Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.<br>(kinda went overBOARD with those aliases. hah. puns.)_
+>
+>**Aliases:** `!resetboard`, `!forceresetboard`, `!forcerefreshboard`, `!frb`, `!fbr`, `!boardrefresh`  
+>**Permission:** Overseer  
+>**Related:** [`!list`](#list)
+
+
+#Marked for Deletion List™ Commands
+
+##!md
+>**Usage:** `!md <Client Name|Board Index> <Reason for Deletion>`
+>
+>_Marks a case as closed, and adds it to the Marked for Deletion List™. (Don't use this without a reason!)_
+>
 >**Aliases:** `!mdadd`  
->**Example:**  
+>**Permission:** Rat  
+>**Related:** [`!delete`](#delete), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)
 
 
-##`!mdlist`
->Shows the Marked for Deletion List™. (For cool people only)
->  
->**Usage:** `!mdlist`  
->**Permission:** `Overseer`  
->**Aliases:**  
->**Example:**  
+##!mdlist
+>**Usage:** `!mdlist`
+>
+>_Shows the Marked for Deletion List™. (For cool people only)_
+>
+>**Permission:** Overseer  
+>**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdremove`](#mdremove)
 
 
-##`!mdremove`
->Removes a case from the Marked for Deletion List™ (Does NOT reopen the case!)
->  
->**Usage:** `!mdremove <Rescue ID>`  
->**Permission:** `Overseer`  
->**Aliases:** `!mdremove` `!mdr` `!mdd` `!mddeny`  
->**Example:**  
+##!mdremove
+>**Usage:** `!mdremove <Database ID>`
+>
+>_Removes a case from the Marked for Deletion List™. (Does NOT reopen the case!)_
+>
+>**Aliases:** `!mdremove`, `!mdr`, `!mdd`, `!mddeny`
+>**Permission:** Overseer  
+>**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
 
-##`!pc`
->Sets a case's platform to PC.
->  
->**Usage:** `!pc <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
+#Debug/Utility Commands
+
+##!flush
+>**Usage:** `!flush`
+>
+>_Resets cached RatNames. Helps with bugged rag names on !assign._
+>
+>**Aliases:** `!resetnames`, `!rn`, `!flushnames`, `!fn`  
+>**Permission:** Rat  
 
 
-##`!pwl`
->Creates and shortens the link for the paperwork of a case.
->  
->**Usage:** `!pwl <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:** `!pwlink` `!paperwork` `!paperworklink`  
->**Example:**  
+##!host
+>**Usage:** `!host`
+>
+>_Shows you your current host to verify priviliges._
+>
+>**Permission:** None
 
 
-##`!quote`
->Recites all known information for the specified open case.
->  
->**Usage:** `!quote <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
-
-
-##`!quoteid`
->Recites all known information for the specified rescue ID.
->  
->**Usage:** `!quoteid <Rescue ID>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
-
-
-##`!ratid`
->Gets a rats' ID from the API.
->  
->**Usage:** `!ratid <ratname>`  
->**Permission:** `Rat`  
+##!ratid
+>**Usage:** `!ratid <Rat Name>`
+>
+>_Gets a rats' ID from the API._
+>
 >**Aliases:** `!id`  
->**Example:**  
+>**Permission:** Rat
 
-
-##`!refreshboard`
->Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.
->  
->**Usage:** `!refreshboard`  
->**Permission:** `Overseer`  
->**Aliases:** `!resetboard` `!forceresetboard` `!forcerefreshboard` `!frb` `!fbr` `!boardrefresh`  
->**Example:**  
-
-
-##`!reopen`
->Reopens a case.
->  
->**Usage:** `!reopen <Rescue ID>`  
->**Permission:** `Overseer`  
->**Aliases:**  
->**Example:**  
-
-
-##`!sub`
->Substitute or delete an existing line of text to the client's case.<br> DOES NOT perform autocorrection/autodetection
->  
->**Usage:** `!sub <Client Name|Case #> <Line Number> [Replacement Text]`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
-
-
-##`!sys`
->Sets a case's system.
->  
->**Usage:** `!sys <Client Name|Case #> <System Name>`  
->**Permission:** `Rat`  
->**Aliases:** `!system` `!loc` `!location`  
->**Example:**  
-
-
-##`!title`
->Sets the Operation title of a rescue.
->  
->**Usage:** `!title <Client Name|Case #> <Title to set>`  
->**Permission:** `Rat`  
->**Aliases:**  
->**Example:**  
-
-
-##`!unassign`
->Removes rats from a client's case.
->  
->**Usage:** `!unassign <Client Name|Case #> <Rat1> [rat2] [rat3]`  
->**Permission:** `Rat`  
->**Aliases:** `!deassign` `!rm` `!remove` `!standdown`  
->**Example:**  
-
-
-##`!version`
->Shows the bot's current version and uptime.
->  
->**Usage:** `!version`  
->**Permission:** `None`  
+##!version
+>**Usage:** `!version`
+>
+>_Shows the bot's current version and uptime._
+>
 >**Aliases:** `!uptime`  
->**Example:**  
-
-
-##`!xb`
->Sets a case's platform to Xbox.
->  
->**Usage:** `!xb <Client Name|Case #>`  
->**Permission:** `Rat`  
->**Aliases:** `(don't worry about it)`  
->**Example:**  
-
-
-*for reference*
-##`!CmdSectionTemplate`
->DESCRIPTION
->  
->**Usage:** `!CmdSectionTemplate <param> [oparam]`  
->**Permission**: `PERMISSION`  
->**Aliases**: `!alias` `!alias2`  
->**Example**:  `!cmdsectiontemplate exampleParam exampleOptionalParam`  
+>**Permission:** None  
