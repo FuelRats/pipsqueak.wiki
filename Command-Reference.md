@@ -1,6 +1,4 @@
-_Disclaimer: This page is a work in progress, and will be fully filled out within the next few days._
-_some cmd sections are missing, I'm still working on those but I ran out of time. -Clapton_
-
+*Disclaimer: This page is a work in progress, and will be fully filled out within the next few days.*
 
 _Click on the commands for more information._
 #Available Commands
@@ -61,7 +59,7 @@ Command | Description
 ##!clear
 >**Usage:** `!clear <Client Name|Board Index> [First Limpet Sender]`
 >
->_Marks a case as closed, and adds the first limpet sender to the case if specified._
+>_Marks a case as closed, and adds the first limpet sender to the case if specified.<br><br>Notes:<br>Setting the first limpet sender only works if the rat is properly registered with the API.<br>Dispatchers are encouraged to always specify the first limpet when able._
 >
 >**Aliases:** `!close`  
 >**Permission:** Rat  
@@ -71,7 +69,7 @@ Command | Description
 ##!cmdr
 >**Usage:** `!cmdr <Client Name|Board Index> <CMDR name>`
 >
->_Sets a client's in-game CMDR name._
+>_Sets a client's in-game CMDR name.<br><br>Notes:<br>Changing the cmdr name changes the "client name" needed to reference the case.<br>If the new name does not match their IRC nick, manually type the new name, or ask the client to use /nick_
 >
 >**Aliases:** `!commander`  
 >**Permission:** Rat  
@@ -133,7 +131,7 @@ Command | Description
 ##!pwl
 >**Usage:** `!pwl <Client Name|Board Index>`
 >
->_Creates and shortens the link for the paperwork of a case.<br>(NOTE: !clear performs the same operation while closing a case!)_
+>_Creates and shortens the link for the paperwork of a case.<br><br>Notes:<br>!clear performs the same operation while closing a case._
 >
 >**Aliases:** `!pwlink`, `!paperwork`, `!paperworklink`  
 >**Permission:** Rat  
@@ -148,7 +146,6 @@ Command | Description
 >**Related:** [`!list`](#list), [`!quoteid`](#quoteid)
 
 
-
 ##!quoteid
 >**Usage:** `!quoteid <Database ID>`
 >
@@ -158,12 +155,59 @@ Command | Description
 >**Related:** [`!list`](#list), [`!quote`](#quote)
 
 
-!reopen
-!sub
-!sys
-!title
-!unassign
-!xb
+##!reopen
+>**Usage:** `!reopen <Database ID>`
+>
+>_Reopens a case._
+>
+>**Permission:** Overseer
+>**Related:** [`!clear`](#clear)
+
+
+##!sub
+>**Usage:** `!sub <Client Name|Board Index> <Line Number> [Replacement Text]`
+>
+>_Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)_
+>
+>**Permission:** Rat  
+>**Related:** [`!grab`](#grab), [`!inject`](#inject)
+
+
+##!sys
+>**Usage:** `!sys <Client Name|Board Index> <System Name>`
+>
+>_Sets a case's system._
+>
+>**Aliases:** `!system`, `!loc`, `!location`  
+>**Permission:** Rat  
+
+
+##!title
+>**Usage:** `!title <Client Name|Board Index> <Title to set>`
+>
+>_Sets the Operation title of a rescue._
+>
+>**Permission:** Rat  
+
+
+##!unassign
+>**Usage:** `!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]`
+>
+>_Removes rats from a client's case._
+>
+>**Aliases:** `!deassign`, `!rm`, `!remove`, `!standdown`  
+>**Permission:** Rat  
+>**Related:** [`!assign`](#assign)
+
+
+##!xb
+>**Usage:** `!xb <Client Name|Board Index>`
+>
+>_Sets a case's platform to Xbox._
+>
+>**Aliases:** `(don't worry about it)`  
+>**Permission:** Rat
+>**Related:** [`!pc`](#pc)
 
 # Board Management
 
@@ -252,6 +296,7 @@ Command | Description
 >
 >**Aliases:** `!id`  
 >**Permission:** Rat
+
 
 ##!version
 >**Usage:** `!version`
