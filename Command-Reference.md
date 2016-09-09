@@ -276,7 +276,7 @@ Command | Description
 >**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
 
-#System Search 
+#Starsystem Search
 
 ##!search
 >**Usage:** `!search <Search query>`
@@ -305,7 +305,7 @@ Command | Description
 >**Related:** [`!search`](#search), [`!sysstats`](#sysstats)
 
 
-#Shortener
+#URL Shortener
 
 ##!short
 >**Usage:** `!short <URL> [desired keyword]`
