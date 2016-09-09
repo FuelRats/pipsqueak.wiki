@@ -292,7 +292,7 @@ Command | Description
 >
 >_Provides statistics of the system search database._
 >
->**Permission:** None   
+>**Permission:** None  
 >**Related:** [`!search`](#search), [`!sysrefresh`](#sysrefresh)
 
 
@@ -301,7 +301,7 @@ Command | Description
 >
 >_Refreshes the starsystem database. Reports the last refresh time otherwise.<br><br>Parameters:<br>`f`: Forces the refresh even if data is stale._
 >
->**Permission:** Overseer (halfop|op)
+>**Permission:** Overseer (halfop|op)  
 >**Related:** [`!search`](#search), [`!sysstats`](#sysstats)
 
 
