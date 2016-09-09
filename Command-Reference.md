@@ -29,10 +29,14 @@ Command | Description
 [`!ratid <Rat Name>`](#ratid) |Gets a rats' ID from the API.
 [`!refreshboard`](#refreshboard) |Forcefully resets the board, and grabs fresh information from the API.<br>(WARNING: Use with care, usage resets board numbers).
 [`!reopen <Database ID>`](#reopen) |Reopens a case.
+[`!search`](#search) |Searches for and sugguests possible system names which match the given search query.
+[`!short <URL> [keyword]`](#short) |shortens a url.<br>If a keyword is specified, it will be used if it's not used already.
 [`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) |Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)
 [`!sys <Client Name|Board Index> <System Name>`](#sys) |Sets a case's system.
+[`!sysrefresh`](#sysrefresh) |Refreshes the starsystem database. Reports the last refresh time otherwise.<br>Parameters:<br>`f`: Forces the refresh even if data is stale.
+[`!sysstats`](#sysstats) |Provides statistics of the system search database.
 [`!title <Client Name|Board Index> <Title to set>`](#title) |Sets the Operation title of a rescue.
-[`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#unassign) |Removes rats from a client's case.
+[`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]...`](#unassign) |Removes rats from a client's case.
 [`!version`](#version) |Shows the bot's current version and uptime.
 [`!xb <Client Name|Board Index>`](#xb) |Sets a case's platform to Xbox.
 
@@ -275,52 +279,41 @@ Command | Description
 #System Search 
 
 ##!search
->**Usage:** `!search <Invalid System Name>`
+>**Usage:** `!search <Search query>`
 >
 >_Searches for and sugguests possible system names which match the given search query._
 > 
->**Permission:** Rat
+>**Permission:** None  
+>**Related:** [`!sysstats`](#sysstats), [`!sysrefresh`](#sysrefresh)
 
 
 ##!sysstats
->**Usage:** `!`
+>**Usage:** `!sysstats`
 >
->__
+>_Provides statistics of the system search database._
 >
->**Aliases:** `!`, `!`  
->**Permission:** Rat  
->**Related:** [`!`](#), [`!`](#)
-
-
-##!scan
->**Usage:** `!`
->
->__
->
->**Aliases:** `!`, `!`  
->**Permission:** Rat  
->**Related:** [`!`](#), [`!`](#)
+>**Permission:** None   
+>**Related:** [`!search`](#search), [`!sysrefresh`](#sysrefresh)
 
 
 ##!sysrefresh
->**Usage:** `!`
+>**Usage:** `!sysrefresh [-f]`
 >
->__
+>_Refreshes the starsystem database. Reports the last refresh time otherwise.<br><br>Parameters:<br>`f`: Forces the refresh even if data is stale._
 >
->**Aliases:** `!`, `!`  
->**Permission:** Rat  
->**Related:** [`!`](#), [`!`](#)
+>**Permission:** Overseer (halfop|op)
+>**Related:** [`!search`](#search), [`!sysstats`](#sysstats)
+
 
 #Shortener
 
 ##!short
->**Usage:** `!`
+>**Usage:** `!short <URL> [desired keyword]`
 >
->__
+>_shortens a url.<br>If a keyword is specified, it will be used if it's not used already._
 >
->**Aliases:** `!`, `!`  
+>**Aliases:** `!shortener`, `!shorten`  
 >**Permission:** Rat  
->**Related:** [`!`](#), [`!`](#)
 
 
 #Debug/Utility
@@ -349,6 +342,14 @@ Command | Description
 >
 >**Aliases:** `!id`  
 >**Permission:** Rat
+
+
+##!scan
+>**Usage:** `!scan <query>`
+>
+>_Used for system name detection testing._
+>
+>**Permission:** Rat  
 
 
 ##!version
