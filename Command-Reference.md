@@ -239,7 +239,7 @@ Command | Description
 >**Related:** [`!list`](#list)
 
 
-#Marked for Deletion List™ Commands
+#Marked for Deletion List™
 
 ##!md
 >**Usage:** `!md <Client Name|Board Index> <Reason for Deletion>`
@@ -270,7 +270,7 @@ Command | Description
 >**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
 
-#Debug/Utility Commands
+#Debug/Utility
 
 ##!flush
 >**Usage:** `!flush`
