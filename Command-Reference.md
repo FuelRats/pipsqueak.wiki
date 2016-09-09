@@ -40,18 +40,18 @@ Command | Description
 # Case Management
 
 ##!active
->**Usage:** `!active <Client Name|Board Index>`  
+>**Usage:** `!active <Client Name|Board Index>`
 >
->_Toggles the active status of a case._  
+>_Toggles the active status of a case._
 >
 >**Aliases:** `!activate`, `!inactive`, `!deactivate`  
->**Permission:** Rat   
+>**Permission:** Rat
 
 
 ##!assign
->**Usage:** `!assign <Client Name|Board Index> <Rat1> [Rat2] [Rat3]...`  
+>**Usage:** `!assign <Client Name|Board Index> <Rat1> [Rat2] [Rat3]...`
 >
->_Assigns rats to a client's case._  
+>_Assigns rats to a client's case._
 >
 >**Aliases:** `!add`, `!go`  
 >**Permission:** Rat  
@@ -74,7 +74,7 @@ Command | Description
 >_Sets a client's in-game CMDR name.<br><br>Notes:<br>Changing the cmdr name changes the "client name" needed to reference the case.<br>If the new name does not match their IRC nick, manually type the new name, or ask the client to use /nick_
 >
 >**Aliases:** `!commander`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!codered
@@ -83,7 +83,7 @@ Command | Description
 >_Toggles the code red status of a case._
 >
 >**Aliases:** `!casered`, `!cr`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!delete
@@ -100,7 +100,7 @@ Command | Description
 >
 >_Toggles the Epic status of a case._
 >
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!grab
@@ -108,7 +108,7 @@ Command | Description
 >
 >_Grabs the last message the client sent, and adds it to their case._
 >
->**Permission:** Rat
+>**Permission:** Rat  
 >**Related:** [`!inject`](#inject), [`!sub`](#sub)
 
 
@@ -136,7 +136,7 @@ Command | Description
 >_Creates and shortens the link for the paperwork of a case.<br><br>Notes:<br>!clear performs the same operation while closing a case._
 >
 >**Aliases:** `!pwlink`, `!paperwork`, `!paperworklink`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!quote
@@ -162,7 +162,7 @@ Command | Description
 >
 >_Reopens a case._
 >
->**Permission:** Overseer
+>**Permission:** Overseer  
 >**Related:** [`!clear`](#clear)
 
 
@@ -181,7 +181,7 @@ Command | Description
 >_Sets a case's system._
 >
 >**Aliases:** `!system`, `!loc`, `!location`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!title
@@ -189,7 +189,7 @@ Command | Description
 >
 >_Sets the Operation title of a rescue._
 >
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!unassign
@@ -208,7 +208,7 @@ Command | Description
 >_Sets a case's platform to Xbox._
 >
 >**Aliases:** `(don't worry about it)`  
->**Permission:** Rat
+>**Permission:** Rat  
 >**Related:** [`!pc`](#pc)
 
 # Board Management
@@ -219,7 +219,7 @@ Command | Description
 >_Lists the last 5 closed rescues, and their corresponding database IDs._
 >
 >**Aliases:** `!recent`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!list
@@ -267,7 +267,7 @@ Command | Description
 >
 >_Removes a case from the Marked for Deletion List™. (Does NOT reopen the case!)_
 >
->**Aliases:** `!mdremove`, `!mdr`, `!mdd`, `!mddeny`
+>**Aliases:** `!mdremove`, `!mdr`, `!mdd`, `!mddeny`  
 >**Permission:** Overseer  
 >**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
@@ -280,7 +280,7 @@ Command | Description
 >_Resets cached RatNames. Helps with bugged rag names on !assign._
 >
 >**Aliases:** `!resetnames`, `!rn`, `!flushnames`, `!fn`  
->**Permission:** Rat  
+>**Permission:** Rat
 
 
 ##!host
@@ -306,4 +306,4 @@ Command | Description
 >_Shows the bot's current version and uptime._
 >
 >**Aliases:** `!uptime`  
->**Permission:** None  
+>**Permission:** None
