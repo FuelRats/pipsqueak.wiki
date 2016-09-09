@@ -1,7 +1,9 @@
 *Disclaimer: This page is a work in progress, and will be fully filled out within the next few days.*
 
-_Click on the commands for more information._
+
 #Available Commands
+_Click on commands for more information._
+
 Command | Description
 --------|------------
 [`!active <Client Name|Board Index>`](#active) |Toggles the active status of a case.
