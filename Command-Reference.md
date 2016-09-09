@@ -272,6 +272,57 @@ Command | Description
 >**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
 
+#System Search 
+
+##!search
+>**Usage:** `!search <Invalid System Name>`
+>
+>_Searches for and sugguests possible system names which match the given search query._
+> 
+>**Permission:** Rat
+
+
+##!sysstats
+>**Usage:** `!`
+>
+>__
+>
+>**Aliases:** `!`, `!`  
+>**Permission:** Rat  
+>**Related:** [`!`](#), [`!`](#)
+
+
+##!scan
+>**Usage:** `!`
+>
+>__
+>
+>**Aliases:** `!`, `!`  
+>**Permission:** Rat  
+>**Related:** [`!`](#), [`!`](#)
+
+
+##!sysrefresh
+>**Usage:** `!`
+>
+>__
+>
+>**Aliases:** `!`, `!`  
+>**Permission:** Rat  
+>**Related:** [`!`](#), [`!`](#)
+
+#Shortener
+
+##!short
+>**Usage:** `!`
+>
+>__
+>
+>**Aliases:** `!`, `!`  
+>**Permission:** Rat  
+>**Related:** [`!`](#), [`!`](#)
+
+
 #Debug/Utility
 
 ##!flush
@@ -307,3 +358,16 @@ Command | Description
 >
 >**Aliases:** `!uptime`  
 >**Permission:** None
+
+
+
+#####_Template_
+
+##!
+>**Usage:** `!`
+>
+>__
+>
+>**Aliases:** `!`, `!`  
+>**Permission:** Rat  
+>**Related:** [`!`](#), [`!`](#)
