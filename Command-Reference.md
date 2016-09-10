@@ -1,45 +1,44 @@
 *Disclaimer: This page is a work in progress, and will be fully filled out within the next few days.*
 
-
-#Available Commands
+#Command List
 _Click on commands for more information._
 
 Command | Description
 --------|------------
-[`!active <Client Name|Board Index>`](#active) |Toggles the active status of a case.
-[`!assign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#assign) |Assigns rats to a client's case.
-[`!clear <Client Name|Board Index> [First Limpet Sender]`](#clear) |Marks a case as closed, and adds the first limpet sender to the case if specified.
-[`!closed`](#closed) |Lists the last 5 closed rescues, and their corresponding database IDs.
-[`!cmdr <Client Name|Board Index> <CMDR name>`](#cmdr) |Sets a client's in-game CMDR name.
-[`!codered <Client Name|Board Index>`](#codered) |Toggles the code red status of a case.
-[`!delete <Database ID|List>`](#delete) |Deletes a rescue, or lists rescues up for deletion.
-[`!epic <Client Name|Board Index>`](#epic) |Toggles the Epic status of a case.
-[`!flush`](#flush) |Resets cached RatNames. Helps with bugged rag names on !assign
-[`!grab <Client Name>`](#grab) |Grabs the last message the client sent, and adds it to their case.
-[`!host`](#host) |Shows you your current host to verify priviliges.
-[`!inject <Client Name|Board Index> <Text to Add>`](#inject) |Injects a custom line of text into the client's case. If no case is found, a new case is opened.
-[`!list [-iru@]`](#list) |List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
-[`!md <Client Name|Board Index> <Reason for Deletion>`](#md) |Marks a case as closed, and adds it to the Marked for Deletion List™.
-[`!mdlist`](#mdlist) |Shows the Marked for Deletion List™. (For cool people only)
-[`!mdremove <Database ID>`](#mdremove) |Removes a case from the Marked for Deletion List™ (Does NOT reopen the case!)
-[`!pc <Client Name|Board Index>`](#pc) |Sets a case's platform to PC.
-[`!pwl <Client Name|Board Index>`](#pwl) |Creates and shortens the link for the paperwork of a case.<br>(NOTE: !clear performs the same operation while closing a case!)
-[`!quote <Client Name|Board Index>`](#quote) |Recites all known information for the specified open case.
-[`!quoteid <Database ID>`](#quoteid) |Recites all known information for the specified Database ID.
-[`!ratid <Rat Name>`](#ratid) |Gets a rats' ID from the API.
-[`!refreshboard`](#refreshboard) |Forcefully resets the board, and grabs fresh information from the API.<br>(WARNING: Use with care, usage resets board numbers).
-[`!reopen <Database ID>`](#reopen) |Reopens a case.
-[`!search`](#search) |Searches for and sugguests possible system names which match the given search query.
-[`!short <URL> [keyword]`](#short) |shortens a url.<br>If a keyword is specified, it will be used if it's not used already.
-[`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) |Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)
-[`!sys <Client Name|Board Index> <System Name>`](#sys) |Sets a case's system.
-[`!sysrefresh`](#sysrefresh) |Refreshes the starsystem database. Reports the last refresh time otherwise.<br>Parameters:<br>`f`: Forces the refresh even if data is stale.
-[`!sysstats`](#sysstats) |Provides statistics of the system search database.
-[`!title <Client Name|Board Index> <Title to set>`](#title) |Sets the Operation title of a rescue.
-[`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]...`](#unassign) |Removes rats from a client's case.
-[`!version`](#version) |Shows the bot's current version and uptime.
-[`!xb <Client Name|Board Index>`](#xb) |Sets a case's platform to Xbox.
-
+[`!active <Client Name|Board Index>`](#active) | Toggles the active status of a case.
+[`!assign <Client Name|Board Index> <Rat1> [Rat2] [Rat3]...`](#assign) | Assigns rats to a client's case.
+[`!clear <Client Name|Board Index> [First Limpet Sender]`](#clear) | Marks a case as closed, and adds the first limpet sender to the case if specified.<br><br>Notes:<br>Setting the first limpet sender only works if the rat is properly registered with the API.<br>Dispatchers are encouraged to always specify the first limpet when able.
+[`!closed`](#closed) | Lists the last 5 closed rescues, and their corresponding database IDs.
+[`!cmdr <Client Name|Board Index> <CMDR name>`](#cmdr) | Sets a client's in-game CMDR name.<br><br>Notes:<br>Changing the cmdr name changes the "client name" needed to reference the case.<br>If the new name does not match their IRC nick, manually type the new name, or ask the client to use /nick
+[`!codered <Client Name|Board Index>`](#codered) | Toggles the code red status of a case.
+[`!delete <Database ID|List>`](#delete) | Deletes a rescue, or lists rescues up for deletion.
+[`!epic <Client Name|Board Index>`](#epic) | Toggles the Epic status of a case.
+[`!flush`](#flush) | Resets cached RatNames. Helps with bugged rag names on !assign.
+[`!grab <Client Name>`](#grab) | Grabs the last message the client sent, and adds it to their case.
+[`!host`](#host) | Shows you your current host to verify priviliges.
+[`!inject <Client Name|Board Index> <Text to Add>`](#inject) | Injects a custom line of text into the client's case. If no case is found, a new case is opened.
+[`!list [-iru@]`](#list) | List the currently active, open cases.<br><br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
+[`!md <Client Name|Board Index> <Reason for Deletion>`](#md) | Marks a case as closed, and adds it to the Marked for Deletion List™. (Don't use this without a reason!)
+[`!mdlist`](#mdlist) | Shows the Marked for Deletion List™. (For cool people only)
+[`!mdremove <Database ID>`](#mdremove) | Removes a case from the Marked for Deletion List™. (Does NOT reopen the case!)
+[`!pc <Client Name|Board Index>`](#pc) | Sets a case's platform to PC.
+[`!pwl <Client Name|Board Index>`](#pwl) | Creates and shortens the link for the paperwork of a case.<br><br>Notes:<br>!clear performs the same operation while closing a case.
+[`!quote <Client Name|Board Index>`](#quote) | Recites all known information for the specified open case.
+[`!quoteid <Database ID>`](#quoteid) | Recites all known information for the specified Database ID.
+[`!ratid <Rat Name>`](#ratid) | Gets a rats' ID from the API.
+[`!refreshboard`](#refreshboard) | Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.<br>(kinda went overBOARD with those aliases. hah. puns.)
+[`!reopen <Database ID>`](#reopen) | Reopens a case.
+[`!scan <query>`](#scan) | Used for system name detection testing.
+[`!search <Search query>`](#search) | Searches for and sugguests possible system names which match the given search query.
+[`!short <URL> [desired keyword]`](#short) | shortens a url.<br>If a keyword is specified, it will be used if it's not used already.
+[`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) | Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)
+[`!sys <Client Name|Board Index> <System Name>`](#sys) | Sets a case's system.
+[`!sysrefresh [-f]`](#sysrefresh) | Refreshes the starsystem database. Reports the last refresh time otherwise.<br><br>Parameters:<br>`f`: Forces the refresh even if data is stale.
+[`!sysstats`](#sysstats) | Provides statistics of the system search database.
+[`!title <Client Name|Board Index> <Title to set>`](#title) | Sets the Operation title of a rescue.
+[`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#unassign) | Removes rats from a client's case.
+[`!version`](#version) | Shows the bot's current version and uptime.
+[`!xb <Client Name|Board Index>`](#xb) | Sets a case's platform to Xbox.
 
 # Case Management
 
@@ -276,7 +275,7 @@ Command | Description
 >**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
 
 
-#Starsystem Search
+#System Search 
 
 ##!search
 >**Usage:** `!search <Search query>`
@@ -305,7 +304,7 @@ Command | Description
 >**Related:** [`!search`](#search), [`!sysstats`](#sysstats)
 
 
-#URL Shortener
+#Shortener
 
 ##!short
 >**Usage:** `!short <URL> [desired keyword]`
