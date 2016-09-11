@@ -1,6 +1,20 @@
 _This page is currently a Work in Progress. It will be filled in with more information soon!_
 
-Facts are information reciting commands. Basically copypasta on demand :smile_cat:.
+Facts are information reciting commands. In the FuelRats IRC, facts are mainly used to quickly give instructions and information to a client.  
+Facts can also be translated, allowing them to be written in multiple languages in IRC. For more information see: [Fact Translations](##translations) 
+
+Fact Usage:
+`!<Fact>[-<Language Code>] [Name1] [name2] [name3]...`  
+
+All facts accept name parameters which make mecha direct the fact at the given IRC user. For example,  
+`!hat alexbrentnall kilo363` will produce:  
+
+> `<MechaSqueak[BOT]> Alexbrentnall, kilo363: Whoever has the hat, has the power`  
+
+Facts can also be written in different languages. For example, if we wanted to address a client whom only speaks Russian,  
+`!kgbfoam-ru RussianClient` will produce:  
+
+> `<MechaSqueak[BOT]> RussianClient: для того, чтобы узнать, как отфильтровать карту галактики для звезд, которые отдают топливо, нажмите здесь: http://bit.ly/1GKXCWv`  
 
 #Available Facts
 
@@ -71,7 +85,7 @@ Facts are information reciting commands. Basically copypasta on demand :smile_ca
 >_Please note down your location then Save and Exit to Main Menu immediately!_
 
 ####`!pw` 
-> **WARNING: Fact is deprecated and will soon be removed. DO NOT USE OLD PAPERWORK LINK.**
+> **WARNING: Fact is deprecated and will soon be removed. DO NOT USE OLD PAPERWORK LINK.**  
 >_Time to do paperwork! http://www.fuelrats.com/paperwork/_
 
 ####`!ratchat` 
@@ -126,3 +140,6 @@ Swedish (sv)          | 22 | NoLifeKing
 If you're interested in translating facts into your language, and want to find out which ones need translating, PM the following command to MechaSqueak on the IRC: `!fact <Language Code>`. 
 
 If there are any facts which we have prioritized the translation of, they will appear below here.
+
+
+
