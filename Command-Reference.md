@@ -1,4 +1,3 @@
-
 MechaSqueak is a IRC chat bot for the FuelRats IRC server. It's major function is to provide integration between the IRC server and the FuelRats Rescue log system. It also assists in reciting information by way of [Facts](), and also has a few extra useful functions like starsystem search.
 
 Commands are written in standard `!Command <Required Parameter> [Optional parameter]` format. Each command detail section contains: the command's syntax (or usage), a description (along with any additional usage notes), aliases, permission required (on the FuelRats IRC server), and links to any directly related commands.
@@ -21,23 +20,23 @@ Command | Description
 [`!host`](#host) | Shows you your current host to verify priviliges.
 [`!inject <Client Name|Board Index> <Text to Add>`](#inject) | Injects a custom line of text into the client's case. If no case is found, a new case is opened.
 [`!ircnick <Client Name|Board Index> <New Client Name>`](#ircnick) | Sets a new client name for the case.
-[`!list [-iru@]`](#list) | List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
-[`!md <Client Name|Board Index> <Reason for Deletion>`](#md) | Marks a case as closed, and adds it to the Marked for Deletion List™.
-[`!mdlist`](#mdlist) | Shows the Marked for Deletion List™.
-[`!mdremove <Database ID>`](#mdremove) | Removes a case from the Marked for Deletion List™.<br>Does NOT reopen the case!
+[`!list [-iru@]`](#list) | List the currently active, open cases.
+[`!md <Client Name|Board Index> <Reason for Deletion>`](#md) | Marks a case as closed, and adds it to the Marked for Deletion List™. (Don't use this without a reason!)
+[`!mdlist`](#mdlist) | Shows the Marked for Deletion List™. (For cool people only)
+[`!mdremove <Database ID>`](#mdremove) | Removes a case from the Marked for Deletion List™. (Does NOT reopen the case!)
 [`!pc <Client Name|Board Index>`](#pc) | Sets a case's platform to PC.
 [`!pwl <Client Name|Board Index>`](#pwl) | Creates and shortens the link for the paperwork of a case.
 [`!quote <Client Name|Board Index>`](#quote) | Recites all known information for the specified open case.
 [`!quoteid <Database ID>`](#quoteid) | Recites all known information for the specified Database ID.
 [`!ratid <Rat Name>`](#ratid) | Gets a rats' ID from the API.
-[`!refreshboard`](#refreshboard) | Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.
+[`!refreshboard`](#refreshboard) | Forcefully resets the board, and grabs fresh information from the API.
 [`!reopen <Database ID>`](#reopen) | Reopens a case.
 [`!scan <query>`](#scan) | Used for system name detection testing.
 [`!search <Search query>`](#search) | Searches for and sugguests possible system names which match the given search query.
 [`!short <URL> [desired keyword]`](#short) | shortens a url.<br>If a keyword is specified, it will be used if it's not used already.
-[`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) | Substitute or delete an existing line of text to the client's case.<br>DOES NOT perform autocorrection/autodetection!
+[`!sub <Client Name|Board Index> <Line Number> [Replacement Text]`](#sub) | Substitute or delete an existing line of text to the client's case.
 [`!sys <Client Name|Board Index> <System Name>`](#sys) | Sets a case's system.
-[`!sysrefresh [-f]`](#sysrefresh) | Refreshes the starsystem database. Reports the last refresh time otherwise.<br>Parameters:<br>`f`: Forces the refresh even if data is stale.
+[`!sysrefresh [-f]`](#sysrefresh) | Refreshes the starsystem database. Reports the last refresh time otherwise.
 [`!sysstats`](#sysstats) | Provides statistics of the system search database.
 [`!title <Client Name|Board Index> <Title to set>`](#title) | Sets the Operation title of a rescue.
 [`!unassign <Client Name|Board Index> <Rat1> [rat2] [rat3]`](#unassign) | Removes rats from a client's case.
@@ -183,7 +182,7 @@ Command | Description
 ##!sub
 >**Usage:** `!sub <Client Name|Board Index> <Line Number> [Replacement Text]`
 >
->_Substitute or delete an existing line of text to the client's case.<br>(DOES NOT perform autocorrection/autodetection!)_
+>_Substitute or delete an existing line of text to the client's case.<br><br>Notes:<br>DOES NOT perform autocorrection/autodetection!_
 >
 >**Permission:** Rat  
 >**Related:** [`!grab`](#grab), [`!inject`](#inject)
@@ -248,7 +247,7 @@ Command | Description
 ##!refreshboard
 >**Usage:** `!refreshboard`
 >
->_Forcefully resets the board, and grabs fresh information from the API.<br>WARNING: Use with care, usage resets board numbers.<br>(kinda went overBOARD with those aliases. hah. puns.)_
+>_Forcefully resets the board, and grabs fresh information from the API.<br><br>WARNING: Use with care, usage resets board numbers.<br>(kinda went overBOARD with those aliases. hah. puns.)_
 >
 >**Aliases:** `!resetboard`, `!forceresetboard`, `!forcerefreshboard`, `!frb`, `!fbr`, `!boardrefresh`  
 >**Permission:** Overseer  
@@ -292,7 +291,7 @@ Command | Description
 >**Usage:** `!search <Search query>`
 >
 >_Searches for and sugguests possible system names which match the given search query._
-> 
+>
 >**Permission:** None  
 >**Related:** [`!sysstats`](#sysstats), [`!sysrefresh`](#sysrefresh)
 
@@ -369,7 +368,6 @@ Command | Description
 >
 >**Aliases:** `!uptime`  
 >**Permission:** None
-
 
 
 #####_Template_
