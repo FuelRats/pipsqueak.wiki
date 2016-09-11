@@ -8,5 +8,6 @@
 * [Debug / Utility](https://github.com/FuelRats/pipsqueak/wiki/Command-Reference#debugutility)
 
 ## [Facts](https://github.com/FuelRats/pipsqueak/wiki/Facts-Reference)
+* [Debug / Utility](https://github.com/FuelRats/pipsqueak/wiki/Command-Reference#debugutility)
 
 ## [Changes](https://github.com/FuelRats/pipsqueak/wiki/Changes)
