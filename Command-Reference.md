@@ -20,6 +20,7 @@ Command | Description
 [`!grab <Client Name>`](#grab) | Grabs the last message the client sent, and adds it to their case.
 [`!host`](#host) | Shows you your current host to verify priviliges.
 [`!inject <Client Name|Board Index> <Text to Add>`](#inject) | Injects a custom line of text into the client's case. If no case is found, a new case is opened.
+[`!ircnick <Client Name|Board Index> <New Client Name>`](#ircnick) | Sets a new client name for the case.
 [`!list [-iru@]`](#list) | List the currently active, open cases.<br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids.
 [`!md <Client Name|Board Index> <Reason for Deletion>`](#md) | Marks a case as closed, and adds it to the Marked for Deletion List™.
 [`!mdlist`](#mdlist) | Shows the Marked for Deletion List™.
@@ -77,7 +78,7 @@ Command | Description
 ##!cmdr
 >**Usage:** `!cmdr <Client Name|Board Index> <CMDR name>`
 >
->_Sets a client's in-game CMDR name.<br><br>Notes:<br>Changing the cmdr name changes the "client name" needed to reference the case.<br>If the new name does not match their IRC nick, manually type the new name, or ask the client to use /nick_
+>_Sets a client's in-game CMDR name._
 >
 >**Aliases:** `!commander`  
 >**Permission:** Rat
@@ -126,6 +127,13 @@ Command | Description
 >**Permission:** Rat  
 >**Related:** [`!grab`](#grab), [`!sub`](#sub)
 
+##!ircnick
+>**Usage:** `!ircnick <Client Name|Board Index> <New Client Name>`
+>
+>_Sets a new client name for the case.<br><br>WARNING:<br> Changing the client name will change the name associated with the case. If the new name does not exactly match the client's IRC nick, certain functions might break!_
+>
+>**Aliases:** `!nick`, `!nickname`  
+>**Permission:** Rat
 
 ##!pc
 >**Usage:** `!pc <Client Name|Board Index>`
@@ -159,7 +167,7 @@ Command | Description
 >
 >_Recites all known information for the specified Database ID._
 >
->**Permission:** Rat  
+>**Permission:** Overseer  
 >**Related:** [`!list`](#list), [`!quote`](#quote)
 
 
