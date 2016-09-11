@@ -4,7 +4,77 @@ Facts are information reciting commands. Basically copypasta on demand :smile_ca
 
 #Available Facts
 
-###EMPTY
+#####`!crinst` 
+>_Once you get told (NOT NOW!), please log into OPEN PLAY, enable your WING BEACON and finally INVITE all your assigned Rats to a Wing!_
+
+#####`!debrief` 
+>_Guide for debriefing clients: http://goo.gl/VT6qyc_
+
+#####`!filtergalmap` 
+>_to learn about Filtering the Galaxy Map click here: http://bit.ly/1GKXCWv_
+
+#####`!galnet` 
+>_Here is a link to Galnet: https://community.elitedangerous.com/galnet_
+
+#####`!invite` 
+>_See this short guide on how to accept Wing Invites: http://marenthyu.de/invites.png_
+
+#####`!kgbfoam` 
+>_to learn about Filtering the Galaxy Map click here: http://bit.ly/1GKXCWv_
+
+#####`!multi` 
+>_Please ignore messages that do not have your name in them, they are most likely not meant for you! We usually have multiple rescues ongoing, so not everything is directed at you!_
+
+#####`!pcbeacon` 
+>_To drop a wing beacon, go to the right-side panel (**Default key 4**), navigate to the functions screen (**Default key Q**), select **BEACON** and set it to **WING**_
+
+#####`!pcfr` 
+>_To send a friend request, go to the menu (**Hit ESC**), click **friends and private groups**, and click **ADD FRIEND**_
+
+#####`!pcmodules` 
+>_To power down your modules, please go to your right panel (default key 4), switch to the MODULES tab (default keys e or q), select every Module once and deactivate it. (You can not deactivate your Power Plant and should not deactivate your Life Support!)_
+
+#####`!pcquit` 
+>_Please log out of the game immediately by pressing **ESC** and selecting **Save and Exit to Main Menu**!_
+
+#####`!pcwing` 
+>_To send a wing request, go to the comms panel (**Default key 2**), **hit ESC** to get out of the chat box, and move to the second panel (**Default key E**). Then select the CMDR you want to invite to your wing and select **Invite to wing**._
+
+#####`!pg` 
+>_To Log into a Private Group, please, from the main menu, click Start, then Private Group, then the rat's  or otherwise told name._
+
+#####`!prep` 
+>_Please drop from super cruise, come to a complete stop and disable all modules EXCEPT life support_
+
+#####`!prepcr` 
+>_Please note down your location then Save and Exit to Main Menu immediately!_
+
+#####`!pw` 
+>_Time to do paperwork! http://www.fuelrats.com/paperwork/_
+
+#####`!ratchat` 
+>_HEY! #fuelrats is for rescue ops only, If you want to chat, Please join #RatChat by typing '/join #RatChat'_
+
+#####`!rc` 
+>_HEY! #fuelrats is for rescue ops only, If you want to chat, Please join #RatChat by typing '/join #RatChat'_
+
+#####`!sc` 
+>_Reactivate your thrusters and Frameshift drive, then Un-target everything and jump to supercruise. Fly away from the star for about 5 light seconds, then drop back down into normal space._
+
+#####`!xbeacon` 
+>_To light your wing beacon hold X and press RIGHT on the D-pad. Press the LB button once then select beacon and set it from OFF to WING_
+
+#####`!xfr` 
+>_To add the rats to your friends list double-tap the XBOX button, then press LEFT on the D-PAD. Now press A and search for the rat's name._
+
+#####`!xmodules` 
+>_To power down your modules, please go to your right panel (default X + right on the D-pad), switch to the MODULES tab (default key RB), select every Module once and deactivate it. (You can not deactivate your Power Plant and should not deactivate your Life Support!)_
+
+#####`!xquit` 
+>_Please log out of the game immediately by pressing **START** and selecting **Save and Exit to Main Menu**!_
+
+#####`!xwing` 
+>_To add the rats to your wing hold the X button and press up on the D-pad, press RB once, then select the name of a rat and select [Invite to wing]_
 
 #Translations
 Facts can be translated into any language.
