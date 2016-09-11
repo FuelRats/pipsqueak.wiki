@@ -51,7 +51,7 @@ Command | Description
 >_Toggles the active status of a case._
 >
 >**Aliases:** `!activate`, `!inactive`, `!deactivate`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!assign
@@ -61,7 +61,7 @@ Command | Description
 >
 >**Aliases:** `!add`, `!go`  
 >**Permission:** Rat  
->**Related:** [`!unassign`](#unassign)
+>**Related:** [`!unassign`](#unassign)  
 
 
 ##!clear
@@ -71,7 +71,7 @@ Command | Description
 >
 >**Aliases:** `!close`  
 >**Permission:** Rat  
->**Related:** [`!reopen`](#reopen)
+>**Related:** [`!reopen`](#reopen)  
 
 
 ##!cmdr
@@ -80,7 +80,7 @@ Command | Description
 >_Sets a client's in-game CMDR name._
 >
 >**Aliases:** `!commander`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!codered
@@ -89,7 +89,7 @@ Command | Description
 >_Toggles the code red status of a case._
 >
 >**Aliases:** `!casered`, `!cr`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!delete
@@ -98,7 +98,7 @@ Command | Description
 >_Deletes a rescue, or lists rescues up for deletion._
 >
 >**Permission:** Overseer  
->**Related:** [`!md`](#md), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)
+>**Related:** [`!md`](#md), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)  
 
 
 ##!epic
@@ -106,7 +106,7 @@ Command | Description
 >
 >_Toggles the Epic status of a case._
 >
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!grab
@@ -115,7 +115,7 @@ Command | Description
 >_Grabs the last message the client sent, and adds it to their case._
 >
 >**Permission:** Rat  
->**Related:** [`!inject`](#inject), [`!sub`](#sub)
+>**Related:** [`!inject`](#inject), [`!sub`](#sub)  
 
 
 ##!inject
@@ -124,7 +124,8 @@ Command | Description
 >_Injects a custom line of text into the client's case. If no case is found, a new case is opened._
 >
 >**Permission:** Rat  
->**Related:** [`!grab`](#grab), [`!sub`](#sub)
+>**Related:** [`!grab`](#grab), [`!sub`](#sub)  
+
 
 ##!ircnick
 >**Usage:** `!ircnick <Client Name|Board Index> <New Client Name>`
@@ -132,7 +133,8 @@ Command | Description
 >_Sets a new client name for the case.<br><br>WARNING:<br> Changing the client name will change the name associated with the case. If the new name does not exactly match the client's IRC nick, certain functions might break!_
 >
 >**Aliases:** `!nick`, `!nickname`  
->**Permission:** Rat
+>**Permission:** Rat  
+
 
 ##!pc
 >**Usage:** `!pc <Client Name|Board Index>`
@@ -140,7 +142,7 @@ Command | Description
 >_Sets a case's platform to PC._
 >
 >**Permission:** Rat  
->**Related:** [`!xb`](#xb)
+>**Related:** [`!xb`](#xb)  
 
 
 ##!pwl
@@ -149,7 +151,7 @@ Command | Description
 >_Creates and shortens the link for the paperwork of a case.<br><br>Notes:<br>!clear performs the same operation while closing a case._
 >
 >**Aliases:** `!pwlink`, `!paperwork`, `!paperworklink`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!quote
@@ -158,7 +160,7 @@ Command | Description
 >_Recites all known information for the specified open case._
 >
 >**Permission:** Rat  
->**Related:** [`!list`](#list), [`!quoteid`](#quoteid)
+>**Related:** [`!list`](#list), [`!quoteid`](#quoteid)  
 
 
 ##!quoteid
@@ -167,7 +169,7 @@ Command | Description
 >_Recites all known information for the specified Database ID._
 >
 >**Permission:** Overseer  
->**Related:** [`!list`](#list), [`!quote`](#quote)
+>**Related:** [`!list`](#list), [`!quote`](#quote)  
 
 
 ##!reopen
@@ -176,7 +178,7 @@ Command | Description
 >_Reopens a case._
 >
 >**Permission:** Overseer  
->**Related:** [`!clear`](#clear)
+>**Related:** [`!clear`](#clear)  
 
 
 ##!sub
@@ -185,7 +187,7 @@ Command | Description
 >_Substitute or delete an existing line of text to the client's case.<br><br>Notes:<br>DOES NOT perform autocorrection/autodetection!_
 >
 >**Permission:** Rat  
->**Related:** [`!grab`](#grab), [`!inject`](#inject)
+>**Related:** [`!grab`](#grab), [`!inject`](#inject)  
 
 
 ##!sys
@@ -194,7 +196,7 @@ Command | Description
 >_Sets a case's system._
 >
 >**Aliases:** `!system`, `!loc`, `!location`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!title
@@ -202,7 +204,7 @@ Command | Description
 >
 >_Sets the Operation title of a rescue._
 >
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!unassign
@@ -212,7 +214,7 @@ Command | Description
 >
 >**Aliases:** `!deassign`, `!rm`, `!remove`, `!standdown`  
 >**Permission:** Rat  
->**Related:** [`!assign`](#assign)
+>**Related:** [`!assign`](#assign)  
 
 
 ##!xb
@@ -222,7 +224,8 @@ Command | Description
 >
 >**Aliases:** `(don't worry about it)`  
 >**Permission:** Rat  
->**Related:** [`!pc`](#pc)
+>**Related:** [`!pc`](#pc)  
+
 
 # Board Management
 
@@ -232,7 +235,7 @@ Command | Description
 >_Lists the last 5 closed rescues, and their corresponding database IDs._
 >
 >**Aliases:** `!recent`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!list
@@ -241,7 +244,7 @@ Command | Description
 >_List the currently active, open cases.<br><br>Parameters:<br>`i`: lists inactive cases.<br>`r`: Show assigned rats.<br>`u`: Show only cases with no assigned rats.<br>`@`: show case ids._
 >
 >**Permission:** Rat  
->**Related:** [`!quote`](#quote), [`!quoteid`](#quoteid), [`!refreshboard`](#refreshboard)
+>**Related:** [`!quote`](#quote), [`!quoteid`](#quoteid), [`!refreshboard`](#refreshboard)  
 
 
 ##!refreshboard
@@ -251,10 +254,10 @@ Command | Description
 >
 >**Aliases:** `!resetboard`, `!forceresetboard`, `!forcerefreshboard`, `!frb`, `!fbr`, `!boardrefresh`  
 >**Permission:** Overseer  
->**Related:** [`!list`](#list)
+>**Related:** [`!list`](#list)  
 
 
-#Marked for Deletion List™
+# Marked for Deletion List™
 
 ##!md
 >**Usage:** `!md <Client Name|Board Index> <Reason for Deletion>`
@@ -263,7 +266,7 @@ Command | Description
 >
 >**Aliases:** `!mdadd`  
 >**Permission:** Rat  
->**Related:** [`!delete`](#delete), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)
+>**Related:** [`!delete`](#delete), [`!mdlist`](#mdlist), [`!mdremove`](#mdremove)  
 
 
 ##!mdlist
@@ -272,7 +275,7 @@ Command | Description
 >_Shows the Marked for Deletion List™. (For cool people only)_
 >
 >**Permission:** Overseer  
->**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdremove`](#mdremove)
+>**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdremove`](#mdremove)  
 
 
 ##!mdremove
@@ -282,10 +285,10 @@ Command | Description
 >
 >**Aliases:** `!mdremove`, `!mdr`, `!mdd`, `!mddeny`  
 >**Permission:** Overseer  
->**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)
+>**Related:** [`!delete`](#delete), [`!md`](#md), [`!mdlist`](#mdlist)  
 
 
-#System Search 
+# System Search
 
 ##!search
 >**Usage:** `!search <Search query>`
@@ -293,7 +296,7 @@ Command | Description
 >_Searches for and sugguests possible system names which match the given search query._
 >
 >**Permission:** None  
->**Related:** [`!sysstats`](#sysstats), [`!sysrefresh`](#sysrefresh)
+>**Related:** [`!sysstats`](#sysstats), [`!sysrefresh`](#sysrefresh)  
 
 
 ##!sysstats
@@ -302,7 +305,7 @@ Command | Description
 >_Provides statistics of the system search database._
 >
 >**Permission:** None  
->**Related:** [`!search`](#search), [`!sysrefresh`](#sysrefresh)
+>**Related:** [`!search`](#search), [`!sysrefresh`](#sysrefresh)  
 
 
 ##!sysrefresh
@@ -311,10 +314,10 @@ Command | Description
 >_Refreshes the starsystem database. Reports the last refresh time otherwise.<br><br>Parameters:<br>`f`: Forces the refresh even if data is stale._
 >
 >**Permission:** Overseer (halfop|op)  
->**Related:** [`!search`](#search), [`!sysstats`](#sysstats)
+>**Related:** [`!search`](#search), [`!sysstats`](#sysstats)  
 
 
-#Shortener
+# Shortener
 
 ##!short
 >**Usage:** `!short <URL> [desired keyword]`
@@ -325,7 +328,7 @@ Command | Description
 >**Permission:** Rat  
 
 
-#Debug/Utility
+# Debug/Utility
 
 ##!flush
 >**Usage:** `!flush`
@@ -333,7 +336,7 @@ Command | Description
 >_Resets cached RatNames. Helps with bugged rag names on !assign._
 >
 >**Aliases:** `!resetnames`, `!rn`, `!flushnames`, `!fn`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!host
@@ -341,7 +344,7 @@ Command | Description
 >
 >_Shows you your current host to verify priviliges._
 >
->**Permission:** None
+>**Permission:** None  
 
 
 ##!ratid
@@ -350,7 +353,7 @@ Command | Description
 >_Gets a rats' ID from the API._
 >
 >**Aliases:** `!id`  
->**Permission:** Rat
+>**Permission:** Rat  
 
 
 ##!scan
@@ -367,7 +370,7 @@ Command | Description
 >_Shows the bot's current version and uptime._
 >
 >**Aliases:** `!uptime`  
->**Permission:** None
+>**Permission:** None  
 
 
 #####_Template_
@@ -379,4 +382,4 @@ Command | Description
 >
 >**Aliases:** `!`, `!`  
 >**Permission:** Rat  
->**Related:** [`!`](#), [`!`](#)
+>**Related:** [`!`](#), [`!`](#)  
