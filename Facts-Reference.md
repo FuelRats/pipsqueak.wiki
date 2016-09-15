@@ -1,4 +1,4 @@
-_This page is currently a Work in Progress. It will be filled in with more information soon!_
+_This page is currently a Work in Progress. It will be fleshed out and refined soon :smile:_
 
 Facts are information reciting commands. In the FuelRats IRC, facts are mainly used to quickly give instructions and information to a client.  
 Facts can also be translated, allowing them to be written in multiple languages in IRC. For more information see: [Fact Translations](##translations) 
